@@ -1,4 +1,4 @@
-host=play.heavensamp.men
+host=185.29.166.254
 port=26000
 verifyport=24003
 allow : no
