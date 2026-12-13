@@ -1,4 +1,4 @@
-host=185.29.166.254
-port=26000
-verifyport=25000
+host=51.68.107.75
+port=21496
+verifyport=21497
 allow : no
