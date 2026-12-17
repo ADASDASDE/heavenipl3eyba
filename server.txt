@@ -1,4 +1,4 @@
 host=play.heavensamp.men
 port=7777
 verifyport=24054
-allow : no
+allow : yes
